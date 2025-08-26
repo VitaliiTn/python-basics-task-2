@@ -40,14 +40,24 @@ print(result)  # Виведе: (-2.0, 9.0, -27.0)
 4. Числа з нулем: `calculate_expression(0.0, 5.0, -2.0)`
 
 ## Запуск тестів
-```bash
-pytest test_main.py
+Windows:
+```powershell
+C:\Users\%USERNAME%\AppData\Local\Microsoft\WindowsApps\python3.exe -m pytest test_main.py
 ```
 
-Для запуску тестів з детальним виводом:
-```bash
-pytest -v test_main.py
+Для запуску тестів з детальним виводом (рекомендовано):
+```powershell
+C:\Users\%USERNAME%\AppData\Local\Microsoft\WindowsApps\python3.exe -m pytest test_main.py -v
 ```
+
+Linux/Mac:
+```bash
+python3 -m pytest test_main.py
+# або з детальним виводом
+python3 -m pytest test_main.py -v
+```
+
+Примітка: В командах для Windows замініть `%USERNAME%` на ім'я вашого користувача.
 
 ## Технічні вимоги
 1. Використовуйте такі оператори:
