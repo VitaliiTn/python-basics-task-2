@@ -41,7 +41,12 @@ print(result)  # Виведе: (-2.0, 9.0, -27.0)
 
 ## Запуск тестів
 ```bash
-python -m unittest test_main.py
+pytest test_main.py
+```
+
+Для запуску тестів з детальним виводом:
+```bash
+pytest -v test_main.py
 ```
 
 ## Технічні вимоги
